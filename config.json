@@ -118,6 +118,9 @@
       "ddizibox": {
         "base": "https://ddizibox.com"
       },
+      "dizibox": {
+        "base": "https://dizibox.live"
+      },
       "dizibak": {
         "base": "https://dizibak.net",
         "player": "https://player.dizibak.net"
