@@ -1665,9 +1665,9 @@
       "version": "1.8.33",
       "enabled": true,
       "supportsExternalPlayer": true,
-      "id": "diziizle",
-      "name": "Dizi İzle",
-      "description": "trdiziizle.xyz yerli dizi arşivi (Cloudflare koruması varsa boş döner).",
+      "id": "dizibox",
+      "name": "Dizibox",
+      "description": "dizibox.live yerli dizi arşivi (Cloudflare koruması varsa boş döner).",
       "supportedTypes": [
         "movie",
         "tv"
