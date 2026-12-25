@@ -791,7 +791,7 @@
   "description": "DiziBox.live films en series",
   "version": "1.8.34",
   "author": "MelihCakir",
-  "supportedTypes": ["movie", "tv", "series"],
+  "supportedTypes": ["movie", "tv"],
   "filename": "providers/dizibox_live.js",
   "enabled": true,
   "formats": [],
