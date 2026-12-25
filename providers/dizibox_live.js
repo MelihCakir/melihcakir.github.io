@@ -207,7 +207,10 @@ function getMeta(args) {
     var parts = String(id).split(":");
     if (parts.length < 3 || parts[0] !== "dizibox_live") return { meta: null };
     var kind = parts[1], slugPart = parts.slice(2).join(":");
-    var url = BASE_URL + "/" + slugPart.replace(/^\/+|\/+$/g, "") + "/";
+    var cleanSlug = slugPart.replace(/^\/+|\/+$/g, "");
+var url = kind === "movie"
+  ? BASE_URL + "/" + cleanSlug + "/"
+  : BASE_URL + "/diziler/" + cleanSlug + "/";
     return requestText(url, BASE_URL + "/").then(function (html) {
       var title = pageTitle(html) || slugPart.replace(/-/g, " ");
       var poster = posterOf(html, url);
