@@ -785,35 +785,7 @@
       ],
       "supportsExternalPlayer": true
     },
-{
-  "id": "dizibox_live",
-  "name": "DiziBox.live",
-  "description": "DiziBox.live films en series",
-  "version": "1.8.34",
-  "author": "MelihCakir",
-  "supportedTypes": ["movie", "tv"],
-  "filename": "providers/dizibox_live.js",
-  "enabled": true,
-  "formats": [],
-  "logo": "https://www.google.com/s2/favicons?domain=dizibox.live&sz=128",
-  "contentLanguage": ["tr"],
-  "catalogs": [
-    {
-      "type": "movie",
-      "id": "anthology_dizibox_live_movies",
-      "name": "DiziBox.live — Filmler",
-      "extra": [{"name": "search", "isRequired": false}]
-    },
-    {
-      "type": "tv",
-      "id": "anthology_dizibox_live_series",
-      "name": "DiziBox.live — Diziler",
-      "extra": [{"name": "search", "isRequired": false}]
-    }
-  ],
-  "resources": ["catalog", "meta"],
-  "supportsExternalPlayer": false
-},
+
     {
       "id": "anthology_spor",
       "name": "Anthology Canlı Spor",
