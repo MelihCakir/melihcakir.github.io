@@ -802,40 +802,18 @@
       "type": "movie",
       "id": "anthology_dizibox_live_movies",
       "name": "DiziBox.live — Filmler",
-      "extra": [
-        {
-          "name": "search",
-          "isRequired": false
-        }
-      ]
+      "extra": [{"name": "search", "isRequired": false}]
     },
     {
       "type": "tv",
       "id": "anthology_dizibox_live_series",
       "name": "DiziBox.live — Diziler",
-      "extra": [
-        {
-          "name": "search",
-          "isRequired": false
-        }
-      ]
+      "extra": [{"name": "search", "isRequired": false}]
     }
   ],
   "resources": ["catalog", "meta"],
   "supportsExternalPlayer": false
 },
-      "catalogs": [
-        {
-          "type": "movie",
-          "id": "anthology_dizibox_live_movies",
-          "name": "DiziBox.live — Filmler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        },
     {
       "id": "anthology_spor",
       "name": "Anthology Canlı Spor",
