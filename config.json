@@ -121,6 +121,9 @@
       "dizibox": {
         "base": "https://dizibox.live"
       },
+      "dizibox_live": {
+        "base": "https://www.dizibox.live"
+      },
       "dizibak": {
         "base": "https://dizibak.net",
         "player": "https://player.dizibak.net"
